@@ -1,0 +1,51 @@
+# Videos (nunca se suben)
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.MP4
+*.MOV
+
+# Fotos (nunca se suben)
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.gif
+*.JPG
+*.JPEG
+*.PNG
+*.HEIC
+
+# Audio pesado (opcional, también fuera)
+*.wav
+*.mp3
+*.m4a
+
+# Contenido de las carpetas de trabajo (solo se guarda la carpeta vacía)
+Videos/*
+Muestras/*
+Referencias/*
+!Videos/.gitkeep
+!Muestras/.gitkeep
+!Referencias/.gitkeep
+
+# Claves y secretos (nunca se suben)
+.env
+.env.*
+*.key
+*.pem
+credenciales*
+secrets*
+
+# Cosas temporales
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+renders/
+temp/
+tmp/
