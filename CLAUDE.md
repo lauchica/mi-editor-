@@ -9,6 +9,7 @@ Habla siempre en **español sencillo**, sin tecnicismos innecesarios.
 - `marca/` — mi identidad: `fuentes/` y `gsap.min.js`.
 - `plantilla-reel/` — plantilla base de HyperFrames para cada reel.
 - `.claude/skills/estilo-reels/` — mi estilo y las correcciones aprobadas.
+- `.claude/skills/effects/` — 51 efectos de video (licencia PolyForm Shield: usar sí, revender no). Su Python va en `.venv` dentro de la skill (no se sube). Para saber en qué segundo digo cada palabra, usa nuestro Whisper (`--word_timestamps True`), no `scripts/words.py`. No crear nunca `scripts/fx_private.py`.
 - `instalar.sh` — instala las herramientas en una sesión nueva en la nube.
 
 ## Al empezar una sesión
