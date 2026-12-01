@@ -49,3 +49,6 @@ __pycache__/
 renders/
 temp/
 tmp/
+
+# Configuración local de Claude (no se sube)
+.claude/settings.local.json
