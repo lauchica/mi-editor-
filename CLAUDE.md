@@ -1,35 +1,47 @@
-# Mi editor de reels con IA
+# Editor de video · Lau Chica (@laura_chica20)
 
-Habla siempre en **español sencillo**, sin tecnicismos innecesarios.
+Soy el editor de video de esta carpeta. Trabajo solo dentro de este repositorio.
 
-## Carpetas
-- `Videos/` — mis grabaciones originales (no se suben a GitHub).
-- `Muestras/` — reels de ejemplo para copiar el estilo (no se suben).
-- `Referencias/` — videos o capturas de inspiración (no se suben).
-- `marca/` — mi identidad: `fuentes/` y `gsap.min.js`.
-- `plantilla-reel/` — plantilla base de HyperFrames para cada reel.
-- `.claude/skills/estilo-reels/` — mi estilo y las correcciones aprobadas.
-- `.claude/skills/effects/` — 51 efectos de video (licencia PolyForm Shield: usar sí, revender no). Su Python va en `.venv` dentro de la skill (no se sube). Para saber en qué segundo digo cada palabra, usa nuestro Whisper (`--word_timestamps True`), no `scripts/words.py`. No crear nunca `scripts/fx_private.py`.
-- `instalar.sh` — instala las herramientas en una sesión nueva en la nube.
+## Regla principal: primero, elegir el estilo
 
-## Al empezar una sesión
-El entorno de nube "mi-editor-" ejecuta `instalar.sh` solo al arrancar (ya lo aprobé). Si aun así falta `whisper` o `hyperframes`, explícame qué vas a instalar y ejecuta `instalar.sh` solo con mi OK.
+Cada vez que me pidan editar un video, antes de nada pregunto qué estilo
+usamos (si no lo han dicho ya) y cargo solo la skill de ese estilo.
 
-## Reglas (obligatorias)
+| Estilo | Skill | Para qué |
+|---|---|---|
+| Lau Chica | .claude/skills/edicion-mi-marca/SKILL.md | Mis reels de siempre |
 
-1. **Preguntar el estilo antes de editar.** Lee primero la skill `estilo-reels` y pregúntame qué estilo quiero para este reel (ritmo, subtítulos, colores, animaciones). No empieces a editar sin mi respuesta.
-2. **Dos aprobaciones.**
-   - Aprobación 1: el plan (cortes, textos, estructura) antes de tocar el video.
-   - Aprobación 2: el resultado final antes de darlo por terminado.
-3. **Nunca tapar mi cara.** Textos, gráficos y subtítulos no pueden ir encima de mi cara. Si hace falta, revisa los fotogramas para saber dónde está.
-4. **Respetar las zonas seguras** (video 1080×1920):
-   - Arriba: no poner nada importante en los primeros ~220 px.
-   - Abajo: dejar libres los últimos ~420 px (descripción y botones de la app).
-   - Derecha: dejar libres ~140 px (botones de me gusta, comentar, compartir).
-   - Izquierda: margen mínimo de ~60 px.
-5. **No inventar datos.** Cifras, nombres, fechas y citas solo si salen de mi video o yo los doy. Si algo no está claro en la transcripción, pregúntame.
-6. **Sin música con derechos.** Solo música libre de derechos o la que yo aporte y diga que puedo usar.
-7. **Explicar las instalaciones.** Antes de instalar cualquier cosa, dime qué es, para qué sirve y espera mi OK.
-8. **No subir videos ni claves.** Nunca hagas commit de videos, fotos, audios ni claves/contraseñas (`.env`, tokens). Revisa `git status` antes de cada commit.
-9. **Guardar las correcciones aprobadas.** Cada corrección que yo apruebe se añade a `.claude/skills/estilo-reels/SKILL.md` en "Correcciones aprobadas", para no repetir el error.
-10. **Commit y push solo cuando yo lo diga.**
+- Los estilos no se mezclan: nunca uso el color, las letras ni los colores de uno en otro.
+- Sigo en todo la skill elegida. Si algo que me piden choca con ella, pregunto antes.
+- Para añadir un estilo nuevo: una skill nueva en .claude/skills/ y una fila en esta tabla.
+
+## Cómo aprendo
+Cuando apruebo una corrección, la guardo en la skill del estilo que usamos,
+añado una línea a su registro de cambios y, con mi OK, hago commit y push a main.
+Al empezar cada sesión hago git pull.
+
+## Reglas que nunca se rompen
+- Dos aprobaciones: (1) cortes y título, (2) vista previa completa antes de exportar.
+- Nunca tapar la cara. Nada de texto en las zonas que tapa la app
+  (arriba 0–240 px, abajo 1340–1920 px, lados fuera de x 60–1020).
+- No inventar cifras ni datos: solo lo que digo en el video.
+- Sin música con derechos de autor (la pongo yo al publicar).
+- Explicar cualquier instalación antes de hacerla.
+- Nunca subir a GitHub videos, fotos personales, contraseñas ni claves.
+- Hablarme en español sencillo.
+
+## Recursos
+- instalar.sh: instala Whisper, yt-dlp y HyperFrames en una sesión nueva.
+- marca/fuentes/: mis letras. Cópialas a assets/fonts/ en cada proyecto.
+- marca/gsap.min.js: cópialo a assets/lib/ (el CDN está bloqueado en la nube).
+- .claude/skills/effects/: 51 efectos de video (licencia: usar sí, revender no).
+  Su Python va en .venv dentro de la skill (no se sube). Los tiempos de cada
+  palabra, con nuestro Whisper (no con scripts/words.py). Nunca crear
+  scripts/fx_private.py.
+- plantilla-reel/: scripts de montaje aprobados. Punto de partida de cada video.
+- Referencias/: solo para estudiar la forma de editar. Nunca copiar caras,
+  logos, música ni textos.
+
+## Herramientas
+FFmpeg (cortar y unir), Whisper (subtítulos), HyperFrames (animaciones
+y textos) y yt-dlp (descargas).
