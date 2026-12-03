@@ -9,7 +9,7 @@ usamos (si no lo han dicho ya) y cargo solo la skill de ese estilo.
 
 | Estilo | Skill | Para qué |
 |---|---|---|
-| Lau Chica | .claude/skills/edicion-mi-marca/SKILL.md | Mis reels de siempre |
+| Lau Chica | .claude/skills/edicion-lauchica/SKILL.md | Mis reels de siempre (pastel, cálido, serifa y fucsia) |
 
 - Los estilos no se mezclan: nunca uso el color, las letras ni los colores de uno en otro.
 - Sigo en todo la skill elegida. Si algo que me piden choca con ella, pregunto antes.

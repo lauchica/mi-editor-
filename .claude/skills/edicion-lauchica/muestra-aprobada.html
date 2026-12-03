@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Playfair"; src: url("../../../marca/fuentes/PlayfairDisplay-600.ttf"); font-weight: 600; }
+  @font-face { font-family: "Playfair"; src: url("../../../marca/fuentes/PlayfairDisplay-600-italic.ttf"); font-weight: 600; font-style: italic; }
+  @font-face { font-family: "Montserrat"; src: url("../../../marca/fuentes/Montserrat-700.ttf"); font-weight: 700; }
+  @font-face { font-family: "Montserrat"; src: url("../../../marca/fuentes/Montserrat-600.ttf"); font-weight: 600; }
+
+  :root {
+    --lavanda: #E8DFF5;
+    --rosa: #FCE1EC;
+    --melocoton: #FFE5D4;
+    --menta: #DDF3EA;
+    --crema: #FFF8F3;
+    --fucsia: #E8368F;
+    --tinta: #2B2233;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; }
+  body { position: relative; font-family: "Montserrat", sans-serif; }
+
+  /* Fondo de ejemplo: simula un video con tono "cálido suave" */
+  .video {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 700px at 70% 20%, #f3d9c6 0%, transparent 60%),
+      radial-gradient(800px 900px at 20% 80%, #d9cbe6 0%, transparent 60%),
+      linear-gradient(160deg, #efe1d6 0%, #e4d6e3 55%, #d8cbd9 100%);
+  }
+  .video::after { /* filtro cálido suave */
+    content: ""; position: absolute; inset: 0;
+    background: rgba(255, 196, 150, 0.10); mix-blend-mode: soft-light;
+  }
+  .silueta { position: absolute; left: 50%; transform: translateX(-50%); }
+  .cabeza { top: 500px; width: 330px; height: 400px; border-radius: 50%; background: #c9b6c4; }
+  .hombros { top: 860px; width: 760px; height: 900px; border-radius: 380px 380px 0 0; background: #bba6b8; }
+  .etiqueta-cara {
+    position: absolute; top: 680px; left: 0; right: 0; text-align: center;
+    font: 600 30px "Montserrat"; color: rgba(43,34,51,.45); letter-spacing: 2px;
+  }
+
+  /* Subtítulos: blanco con borde, frases cortas */
+  .sub {
+    position: absolute; left: 60px; right: 60px; text-align: center;
+    font: 700 66px/1.18 "Montserrat"; color: #fff;
+    -webkit-text-stroke: 12px var(--tinta); paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(43,34,51,.25);
+  }
+  .sub .acento { color: var(--fucsia); }
+
+  /* Título del gancho: serifa elegante, entra palabra a palabra */
+  .gancho {
+    position: absolute; top: 260px; left: 60px; right: 60px;
+    background: rgba(255, 248, 243, 0.86);
+    border-radius: 34px; padding: 26px 40px 30px;
+    box-shadow: 0 18px 50px rgba(43,34,51,.18);
+    font: 600 72px/1.1 "Playfair"; color: var(--tinta); text-align: center;
+  }
+  .gancho em { font-style: italic; color: var(--fucsia); }
+  .gancho .w { display: inline-block; }
+  .gancho .w.pendiente { opacity: 0; transform: translateY(14px); }
+
+  /* Tarjeta cristal pastel */
+  .tarjeta {
+    position: absolute; left: 90px; right: 90px;
+    background: linear-gradient(150deg, rgba(255,255,255,.55), rgba(232,223,245,.42));
+    backdrop-filter: blur(26px); -webkit-backdrop-filter: blur(26px);
+    border: 2px solid rgba(255,255,255,.75);
+    border-radius: 44px; padding: 40px 48px;
+    box-shadow: 0 24px 60px rgba(43,34,51,.18);
+    color: var(--tinta);
+  }
+  .tarjeta h3 { font: italic 600 56px/1.1 "Playfair"; margin-bottom: 16px; }
+  .item { display: flex; align-items: center; gap: 24px; font: 600 42px/1.2 "Montserrat"; margin: 12px 0; }
+  .num {
+    flex: none; width: 62px; height: 62px; border-radius: 50%;
+    background: var(--fucsia); color: #fff; display: grid; place-items: center;
+    font: 700 38px "Montserrat"; box-shadow: 0 6px 16px rgba(232,54,143,.35);
+  }
+  .item.pendiente { opacity: .28; }
+  .frase { font: 600 56px/1.18 "Playfair"; text-align: center; }
+  .frase em { font-style: italic; color: var(--fucsia); }
+  .sticker { position: absolute; width: 96px; height: 96px; }
+
+  /* Guía de zonas seguras (solo en la versión con guía) */
+  .guia { display: none; }
+  body.con-guia .guia { display: block; }
+  .zona { position: absolute; background: rgba(255, 0, 80, .18); }
+  .zona-label { position: absolute; font: 700 28px "Montserrat"; color: #b0004f; padding: 10px 16px; }
+</style>
+</head>
+<body>
+  <div class="video"></div>
+  <div class="silueta hombros"></div>
+  <div class="silueta cabeza"></div>
+  <div class="etiqueta-cara">AQUÍ VA TU CARA</div>
+
+  <div id="capa"></div>
+
+  <div class="guia">
+    <div class="zona" style="top:0;left:0;right:0;height:240px"></div>
+    <div class="zona-label" style="top:96px;left:0;right:0;text-align:center">ZONA DE LA APP · arriba 0–240</div>
+    <div class="zona" style="top:1340px;left:0;right:0;bottom:0"></div>
+    <div class="zona-label" style="top:1600px;left:0;right:0;text-align:center">ZONA DE LA APP · abajo 1340–1920</div>
+    <div class="zona" style="top:240px;left:0;width:60px;height:1100px"></div>
+    <div class="zona" style="top:240px;right:0;width:60px;height:1100px"></div>
+  </div>
+
+<script>
+const sparkle = `<svg class="sticker" viewBox="0 0 100 100" style="__POS__">
+  <path d="M50 4 C54 34 66 46 96 50 C66 54 54 66 50 96 C46 66 34 54 4 50 C34 46 46 34 50 4Z" fill="#E8368F"/>
+  <path d="M82 10 C83 18 86 21 94 22 C86 23 83 26 82 34 C81 26 78 23 70 22 C78 21 81 18 82 10Z" fill="#F7A8CC"/>
+</svg>`;
+
+const escenas = {
+  // 1) Gancho: título serif entrando palabra a palabra + subtítulo debajo de la cara
+  gancho: `
+    <div class="gancho">
+      <span class="w">Tres</span> <span class="w">herramientas</span> <span class="w">que</span>
+      <span class="w">uso</span> <em class="w">cada</em> <em class="w pendiente">día</em>
+    </div>
+    <div class="sub" style="top:1150px">y que me hacen la vida<br><span class="acento">mucho más fácil</span></div>`,
+
+  // 2) Tarjeta de lista numerada; los subtítulos suben porque la tarjeta ocupa la parte baja
+  lista: `
+    <div class="sub" style="top:268px">la segunda es <span class="acento">mi favorita</span></div>
+    <div class="tarjeta" style="top:900px">
+      <h3>Mis 3 imprescindibles</h3>
+      <div class="item"><div class="num">1</div>Organizar el día</div>
+      <div class="item"><div class="num">2</div>Escribir más rápido</div>
+      <div class="item pendiente"><div class="num">3</div>Editar mis fotos</div>
+    </div>`,
+
+  // 3) Tarjeta de frase clave + sticker pequeño; subtítulo justo encima de la zona de la app
+  frase: `
+    <div class="tarjeta" style="top:895px; padding:44px 54px">
+      <div class="frase">Lo importante no es hacerlo <em>perfecto</em>, es <em>empezar</em></div>
+    </div>
+    ${sparkle.replace('__POS__', 'top:830px; right:96px')}
+    <div class="sub" style="top:1215px">así que <span class="acento">empieza hoy</span></div>`
+};
+
+const p = new URLSearchParams(location.search);
+document.getElementById('capa').innerHTML = escenas[p.get('escena') || 'gancho'];
+if (p.get('guia') === '1') document.body.classList.add('con-guia');
+</script>
+</body>
+</html>
