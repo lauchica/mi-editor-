@@ -1,12 +1,13 @@
 # Estilo Lau Chica · resumen
 
 - **Tono:** cercano y cálido, para público general.
-- **Color:** pastel (lavanda, rosa, melocotón, menta, crema) con acento fucsia `#E8368F`; imagen cálida suave.
-- **Letras:** Playfair Display para títulos y Montserrat Bold para subtítulos. Mayúsculas normales.
-- **Subtítulos:** frases cortas, blanco con borde oscuro; se mueven para no tapar la cara.
-- **Gancho:** texto nuevo en cada video, recuadro crema, entra palabra a palabra y dura la primera frase.
+- **Color:** pastel (lavanda, rosa, melocotón, menta, crema) con acento fucsia `#E8368F` y rosa claro `#FF7DBE` sobre video; imagen cálida suave.
+- **Letras:** Playfair Display para títulos y Montserrat para subtítulos. Mayúsculas normales, salvo la primera línea del gancho y del cierre.
+- **Subtítulos:** discretos, frases cortas, blancos con sombra suave; se mueven para no tapar la cara.
+- **Gancho:** sin recuadro, con MAYÚSCULAS en Montserrat y la idea clave en cursiva Playfair rosa. Entra palabra a palabra y dura la primera frase.
 - **Portada:** fotograma del video con el texto del gancho.
-- **Ritmo:** natural, sin errores ni silencios largos, zooms suaves.
-- **Tarjetas:** cristal pastel para listas numeradas y frases clave; 1–2 stickers pequeños.
+- **Ritmo:** natural, sin errores ni silencios largos. Zooms suaves y planos de apoyo cada 4–6 s si los hay.
+- **Tarjetas:** cristal pastel para listas numeradas y frases clave. Pantallas dentro de un móvil con el fondo desenfocado. 1–2 stickers pequeños.
+- **Cierre:** plano oscurecido con la frase final y @laura_chica20.
 - **Sonido:** efectos sutiles generados (pop, whoosh, clic, ding), voz limpia, sin música.
 - **Entrega:** 1080×1920 a 30 fps, portada y texto del post, nombres con fecha y tema.

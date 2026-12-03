@@ -7,7 +7,7 @@ description: Estilo de edición "Lau Chica" (@laura_chica20) para sus reels de s
 
 Lee esta skill entera antes de editar con este estilo. No mezcles nada de otros estilos.
 Resumen rápido en `estilo.md`. Aspecto aprobado en `muestra-aprobada.html`
-(ábrela con `?escena=gancho|lista|frase` y `&guia=1` para ver las zonas seguras).
+(ábrela con `?escena=gancho|lista|frase|pantalla|cierre` y `&guia=1` para ver las zonas seguras).
 
 Reglas de CLAUDE.md que siempre mandan: dos aprobaciones, nunca tapar la cara,
 zonas seguras (arriba 0–240, abajo 1340–1920, lados fuera de x 60–1020),
@@ -30,29 +30,35 @@ no inventar datos, sin música con derechos.
 - Títulos y tarjetas: **Playfair Display** 600 (cursiva 600 para palabras destacadas en fucsia).
 - Subtítulos y texto de listas: **Montserrat** Bold 700 (listas en 600).
 - Mayúsculas normales: mayúscula solo al inicio y en nombres propios.
+  Excepción: la primera línea del gancho y del cierre va en MAYÚSCULAS (Montserrat 800).
 - Archivos en `marca/fuentes/`; copiarlos a `assets/fonts/` de cada proyecto.
 
 ## D. Subtítulos
 - Frases cortas: 3–5 palabras por bloque, máximo 2 líneas.
-- Blanco `#FFFFFF` con borde tinta de 12 px (`paint-order: stroke fill`) y sombra suave.
-- Tamaño 66 px, interlineado 1.18, centrados, ancho entre x 60 y 1020.
-- Resaltar en fucsia 1–3 palabras clave por frase (no más).
-- **Se adaptan**: van debajo de la cara (≈ y 1150–1310). Si una tarjeta ocupa la parte baja,
-  suben arriba (≈ y 268). Nunca encima de la cara ni en las zonas de la app.
+- **Discretos**: Montserrat Bold 48 px, interlineado 1.25, blanco, **sin borde**,
+  con sombra suave en capas: `0 1px 2px rgba(20,12,24,.7), 0 2px 6px rgba(20,12,24,.55), 0 6px 22px rgba(20,12,24,.45)`.
+- Centrados, ancho entre x 60 y 1020.
+- Resaltar 1–3 palabras clave por frase en rosa claro `#FF7DBE` (el fucsia oscuro se lee mal sobre video).
+- **Se adaptan**: van debajo de la cara (≈ y 1170–1300). Si una tarjeta o un móvil ocupa la parte baja,
+  suben arriba (≈ y 268) o van justo debajo del móvil. Nunca encima de la cara ni en las zonas de la app.
+- Comprobar la lectura en cada video: si el fondo es muy claro, reforzar la sombra (nunca volver al borde grueso sin preguntar).
 - Transcribir con Whisper (`--word_timestamps True`) y revisar la ortografía. No cambiar lo que digo.
 
 ## E. Títulos del gancho
 - El texto se decide en cada video: proponer 3 opciones (pregunta, promesa o frase fuerte)
   en la aprobación 1 de cortes y título.
-- Recuadro crema `rgba(255,248,243,.86)`, esquinas de 34 px, sombra suave.
-- Playfair 600 a 72 px en tinta; 1–2 palabras en cursiva fucsia.
-- Arriba, por encima de la cara (empieza en y ≈ 260 y termina antes de la frente).
+- **Mezcla de letras sin recuadro**, directamente sobre el video:
+  - Línea 1: Montserrat 800, 58 px, MAYÚSCULAS, blanco, espaciado de 3 px (2–3 palabras).
+  - Línea 2: Playfair cursiva 600, 92 px, rosa `#FF7DBE` (la idea clave, 2–4 palabras).
+  - Sombra: `0 2px 6px rgba(20,12,24,.45), 0 6px 26px rgba(20,12,24,.35)`.
+- Cada línea cabe en una sola fila: si una palabra queda sola, repartir de nuevo las palabras o acortar.
+- Arriba, por encima de la cara (empieza en y ≈ 262 y termina antes de la frente).
 - Entra **palabra a palabra** (fundido + subida de 14 px por palabra, al ritmo de la voz).
 - Se queda **toda la primera frase** y sale con un fundido suave.
 
 ## F. Portadas
 - Un fotograma del video: cara visible, ojos abiertos, expresión natural.
-- Texto: el mismo del gancho, con el estilo del gancho (recuadro crema y Playfair).
+- Texto: el mismo del gancho, con el estilo del gancho (mezcla MAYÚSCULAS + cursiva Playfair, sin recuadro).
 - Perfil "parecido": mismos colores y letras; la posición del texto puede variar según la foto.
 - El texto, dentro de la zona central para que se lea también en la cuadrícula del perfil (recorte 4:5 y 1:1).
 
@@ -62,6 +68,8 @@ no inventar datos, sin música con derechos.
   dejar las que suenen naturales.
 - Zooms **suaves** (105–115 %) en frases importantes; nunca más de 2x.
 - Disimular saltos de corte con un zoom suave cuando haga falta.
+- **Planos de apoyo**: si Laura graba tomas de manos, móvil, tablet u ordenador, alternarlas con su cara
+  para que haya un plano nuevo cada **4–6 s**. Nunca inventar planos que no existen; si no hay, usar zooms.
 
 ## H. Tarjetas y stickers
 - Tipos: **listas numeradas** (los puntos aparecen mientras los nombro; los que faltan, al 28 % de opacidad)
@@ -73,6 +81,12 @@ no inventar datos, sin música con derechos.
 - Stickers: **pocos y pequeños** (1–2 por video), p. ej. la estrella fucsia de la muestra.
   Siempre dentro de los márgenes.
 - Datos y cifras en tarjetas: solo lo que digo en el video.
+- **Pantallas en móvil**: las grabaciones de pantalla van dentro de un marco de teléfono
+  (450×880 px, esquinas de 64 px, marco `#1D1720` con isla) centrado (≈ y 290–1170),
+  sobre el plano de Laura desenfocado (blur 28 px, brillo 88 %). Subtítulo justo debajo del móvil.
+- **Cierre**: último plano oscurecido y desenfocado (blur 22 px, brillo 55 %) con la frase final
+  en el estilo del gancho (MAYÚSCULAS + cursiva rosa) y `@laura_chica20` en Montserrat 700, 44 px, blanco.
+  Va sobre el pecho (≈ y 1000–1300), nunca sobre la cara. Sin logos de redes sociales.
 
 ## I. Sonidos, audio y música
 - Efectos **sutiles**: pop suave (tarjetas y stickers), whoosh (zooms y transiciones),
@@ -93,11 +107,16 @@ no inventar datos, sin música con derechos.
 Cada vez que Laura apruebe una corrección, añádela aquí:
 `- AAAA-MM-DD: qué estaba mal → cómo se hace ahora`
 
-- 2026-12-03: el título del gancho tapaba la parte alta de la cabeza → título compacto (72 px) que termina antes de la frente.
+- 2026-12-03: el título del gancho tapaba la parte alta de la cabeza → el gancho termina siempre antes de la frente; si no cabe, se reduce o se acorta.
 - 2026-12-03: un sticker se salía del margen lateral → todo elemento, sticker incluido, entre x 60 y 1020.
 - 2026-12-03: una tarjeta se metía en la zona baja de la app → las tarjetas terminan antes de y 1340; si no cabe, se reduce el texto.
 - 2026-12-03: un subtítulo pisaba una tarjeta → subtítulos y tarjetas nunca se solapan; se mueve el subtítulo.
+- 2026-12-03: en el gancho una palabra quedaba sola en una línea («USO») → cada línea del gancho cabe en una fila; se reparten las palabras.
+- 2026-12-03: los subtítulos discretos se leían peor sobre fondo claro → sombra en tres capas y comprobación en cada video.
 
 ## Registro de cambios
 - 2026-12-03: skill creada a partir de la entrevista y de las muestras aprobadas (secciones A–J).
   Sustituye a la antigua `edicion-mi-marca`. Referencias de video pendientes de recibir.
+- 2026-12-03: ajustes tras estudiar 3 referencias (solo la forma de editar) y aprobar las muestras v2:
+  gancho con mezcla de letras sin recuadro, subtítulos discretos, planos de apoyo cada 4–6 s,
+  pantallas dentro de un móvil y cierre con @laura_chica20. Color e imagen sin cambios (cálido suave).
