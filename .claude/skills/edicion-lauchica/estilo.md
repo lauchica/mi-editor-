@@ -1,7 +1,7 @@
 # Estilo Lau Chica · resumen
 
 - **Tono:** cercano y cálido, para público general.
-- **Color:** pastel (lavanda, rosa, melocotón, menta, crema) con acento fucsia `#E8368F` y rosa claro `#FF7DBE` sobre video; imagen cálida suave.
+- **Color:** pastel (lavanda, rosa, melocotón, menta, crema) con acento fucsia `#E8368F` y rosa claro `#FF7DBE` sobre video; imagen cálida suave y con un poco más de color (piel siempre natural, nunca naranja).
   Con fondo rojo o muy fuerte: nada de fucsia; resaltados en dorado claro y acentos de tarjeta en el color del fondo.
 - **Letras:** Playfair Display para títulos y Montserrat para subtítulos. Mayúsculas normales, salvo la primera línea del gancho y del cierre.
 - **Subtítulos:** discretos, frases cortas, blancos con sombra suave; se mueven para no tapar la cara.

@@ -25,6 +25,10 @@ no inventar datos, sin música con derechos.
 - Texto oscuro: tinta `#2B2233` (nunca negro puro).
 - Imagen del video: **cálido suave**. Corregir exposición y balance, luego un toque dorado ligero.
   Piel natural: si la piel se ve naranja, bajar el efecto.
+- **Con un poco más de color**: el video debe verse vivo, no apagado. Ajuste aprobado:
+  `eq=contrast=1.05:brightness=0.015:saturation=1.08,vibrance=intensity=0.20` + el toque cálido
+  (`colorbalance=rm=0.015:bm=-0.02:rh=0.02:gh=0.005:bh=-0.02`). Probar niveles en fotogramas de cada fondo
+  y quedarse con el más alto en el que la piel **no** se ponga naranja.
 
 ## C. Letras
 - Títulos y tarjetas: **Playfair Display** 600 (cursiva 600 para palabras destacadas en fucsia).
@@ -128,6 +132,7 @@ Cada vez que Laura apruebe una corrección, añádela aquí:
 - 2026-12-03 (reel 1202): quedaban fotogramas mirando el celular al final de tomas → revisar inicio y final de cada toma y cortar donde termina la voz.
 - 2026-12-03 (reel 1202): «Quédate» no se oía (el corte cayó en una risa) → comprobar escuchando que cada palabra clave suena; solo la palabra, sin risas ni ruidos.
 - 2026-12-03 (reel 1202): una toma sonaba dura y otra suave → emparejar volumen y tono de cada toma antes de nivelar.
+- 2026-12-03 (reel 1202): el video se veía apagado → más color (saturación 1.08 + vibrance 0.20, contraste 1.05), siempre con la piel natural.
 
 ## Registro de cambios
 - 2026-12-03: skill creada a partir de la entrevista y de las muestras aprobadas (secciones A–J).
@@ -137,3 +142,4 @@ Cada vez que Laura apruebe una corrección, añádela aquí:
   pantallas dentro de un móvil y cierre con @laura_chica20. Color e imagen sin cambios (cálido suave).
 - 2026-12-03: correcciones del reel 1202: colores para fondos rojos/fuertes (D, H), revisión de inicio y final
   de toma y de palabras clave (G), y voz emparejada por toma (I).
+- 2026-12-03: imagen con un poco más de color (B), aprobada en el reel 1202.
