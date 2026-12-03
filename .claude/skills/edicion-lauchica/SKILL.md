@@ -42,6 +42,8 @@ no inventar datos, sin música con derechos.
 - **Se adaptan**: van debajo de la cara (≈ y 1170–1300). Si una tarjeta o un móvil ocupa la parte baja,
   suben arriba (≈ y 268) o van justo debajo del móvil. Nunca encima de la cara ni en las zonas de la app.
 - Comprobar la lectura en cada video: si el fondo es muy claro, reforzar la sombra (nunca volver al borde grueso sin preguntar).
+- **Fondo rojo o muy fuerte**: nada de fucsia ni rosa. Las palabras resaltadas sobre el video van en
+  **dorado claro** `#FFE0B8` (gancho, subtítulos y cierre); se lee claro y combina con luces cálidas.
 - Transcribir con Whisper (`--word_timestamps True`) y revisar la ortografía. No cambiar lo que digo.
 
 ## E. Títulos del gancho
@@ -68,6 +70,10 @@ no inventar datos, sin música con derechos.
   dejar las que suenen naturales.
 - Zooms **suaves** (105–115 %) en frases importantes; nunca más de 2x.
 - Disimular saltos de corte con un zoom suave cuando haga falta.
+- **Revisar fotograma a fotograma el principio y el final de cada toma**: fuera celular, miradas al móvil,
+  risas o gestos que no son del video. Cortar justo cuando termina la voz.
+- Comprobar que cada palabra clave se oye de verdad (escuchar el trozo, no fiarse solo de los tiempos de Whisper).
+  Si la palabra solo está en una toma con algo que sobra, se puede dejar su audio y poner la imagen de otro momento.
 - **Planos de apoyo**: si Laura graba tomas de manos, móvil, tablet u ordenador, alternarlas con su cara
   para que haya un plano nuevo cada **4–6 s**. Nunca inventar planos que no existen; si no hay, usar zooms.
 
@@ -77,6 +83,9 @@ no inventar datos, sin música con derechos.
 - Estilo **cristal pastel**: degradado blanco→lavanda translúcido, desenfoque de 26 px,
   borde blanco de 2 px, esquinas de 44 px, sombra suave.
 - Títulos de tarjeta en Playfair cursiva; números en círculo fucsia con número blanco.
+- **Fondo rojo o muy fuerte**: el acento de las tarjetas (números de lista y palabra destacada) toma
+  el color del fondo (p. ej. rojo árbol `#C8161F`), el cristal se hace más blanco
+  (`rgba(255,255,255,.72)` → `rgba(232,223,245,.6)`) y el sticker pasa a dorado `#F2C27A`.
 - Colocación: debajo de la cara (≈ y 895–1320) y entre x 90 y 990. Si choca con un subtítulo, el subtítulo se mueve.
 - Stickers: **pocos y pequeños** (1–2 por video), p. ej. la estrella fucsia de la muestra.
   Siempre dentro de los márgenes.
@@ -94,6 +103,8 @@ no inventar datos, sin música con derechos.
 - Los efectos los **genero yo** con código (ffmpeg/síntesis): 100 % libres de derechos.
 - Volumen de los efectos: **bajos**, siempre por debajo de la voz (unos −18 a −22 dB respecto a la voz).
 - Voz: **limpiar y nivelar** (quitar ruido de fondo, volumen parejo, aprox. −14 LUFS).
+- **Emparejar las tomas antes de nivelar**: medir cada toma (volumen y agudos) e igualarlas
+  (misma sonoridad, ±1 dB; suavizar con EQ la toma que suene más dura), luego un compresor suave y el −14 LUFS final.
 - **Sin música**: la pone Laura en la app al publicar.
 
 ## J. Entrega
@@ -113,6 +124,10 @@ Cada vez que Laura apruebe una corrección, añádela aquí:
 - 2026-12-03: un subtítulo pisaba una tarjeta → subtítulos y tarjetas nunca se solapan; se mueve el subtítulo.
 - 2026-12-03: en el gancho una palabra quedaba sola en una línea («USO») → cada línea del gancho cabe en una fila; se reparten las palabras.
 - 2026-12-03: los subtítulos discretos se leían peor sobre fondo claro → sombra en tres capas y comprobación en cada video.
+- 2026-12-03 (reel 1202): el fucsia no combinaba con un fondo rojo → con fondo rojo o muy fuerte, resaltados en dorado claro sobre video y acento de tarjetas (números, palabra destacada) en el color del fondo.
+- 2026-12-03 (reel 1202): quedaban fotogramas mirando el celular al final de tomas → revisar inicio y final de cada toma y cortar donde termina la voz.
+- 2026-12-03 (reel 1202): «Quédate» no se oía (el corte cayó en una risa) → comprobar escuchando que cada palabra clave suena; solo la palabra, sin risas ni ruidos.
+- 2026-12-03 (reel 1202): una toma sonaba dura y otra suave → emparejar volumen y tono de cada toma antes de nivelar.
 
 ## Registro de cambios
 - 2026-12-03: skill creada a partir de la entrevista y de las muestras aprobadas (secciones A–J).
@@ -120,3 +135,5 @@ Cada vez que Laura apruebe una corrección, añádela aquí:
 - 2026-12-03: ajustes tras estudiar 3 referencias (solo la forma de editar) y aprobar las muestras v2:
   gancho con mezcla de letras sin recuadro, subtítulos discretos, planos de apoyo cada 4–6 s,
   pantallas dentro de un móvil y cierre con @laura_chica20. Color e imagen sin cambios (cálido suave).
+- 2026-12-03: correcciones del reel 1202: colores para fondos rojos/fuertes (D, H), revisión de inicio y final
+  de toma y de palabras clave (G), y voz emparejada por toma (I).
