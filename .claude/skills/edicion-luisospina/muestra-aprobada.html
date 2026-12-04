@@ -1,0 +1,55 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Muestra Luis Ospina</title><style>
+@font-face{font-family:"Poppins";src:url("../../../marca/fuentes/Poppins-700.ttf");font-weight:700}
+@font-face{font-family:"Poppins";src:url("../../../marca/fuentes/Poppins-800.ttf");font-weight:800}
+@font-face{font-family:"Inter";src:url("../../../marca/fuentes/Inter-600.ttf");font-weight:600}
+@font-face{font-family:"Inter";src:url("../../../marca/fuentes/Inter-700.ttf");font-weight:700}
+:root{--marino:#0F1B2D;--marino-2:#1B2B45;--naranja:#FF7A1A;--hielo:#F4F6FA;--gris:#9AA6B8}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+body{position:relative;font-family:"Inter"}
+#bg{position:absolute;inset:0;background:radial-gradient(900px 700px at 70% 20%,#3a4a63 0%,transparent 60%),linear-gradient(160deg,#2a3346 0%,#1c2433 60%,#121823 100%)}
+.silueta{position:absolute;left:50%;transform:translateX(-50%)}.cabeza{top:500px;width:330px;height:420px;border-radius:50%;background:#56627a}
+.hombros{top:900px;width:760px;height:900px;border-radius:380px 380px 0 0;background:#465168}
+.etiqueta-cara{position:absolute;top:690px;left:0;right:0;text-align:center;font:600 30px "Inter";color:rgba(244,246,250,.55);letter-spacing:2px}
+.sub{position:absolute;left:60px;right:60px;text-align:center;font:700 50px/1.22 "Inter";color:#fff;
+ text-shadow:0 0 2px rgba(5,10,20,.9),0 2px 4px rgba(5,10,20,.8),0 4px 18px rgba(5,10,20,.55)}
+.sub .a{color:var(--naranja)}
+.gancho{position:absolute;left:50%;transform:translateX(-50%);background:var(--marino);border-radius:14px;
+ padding:22px 34px 24px;text-align:center;box-shadow:0 14px 40px rgba(5,10,20,.45);white-space:nowrap}
+.gancho .l1{display:block;font:800 60px/1.08 "Poppins";color:#fff;text-transform:uppercase;letter-spacing:.5px}
+.gancho .l1 .a{color:var(--naranja)}
+.gancho .raya{display:block;width:90px;height:6px;border-radius:3px;background:var(--naranja);margin:14px auto 0}
+.tarjeta{position:absolute;left:90px;right:90px;background:var(--marino);border-radius:16px;padding:34px 42px;
+ box-shadow:0 20px 50px rgba(5,10,20,.45);color:var(--hielo);border-top:6px solid var(--naranja)}
+.tarjeta h3{font:800 46px/1.1 "Poppins";margin-bottom:18px;color:#fff}
+.item{display:flex;align-items:center;gap:22px;font:600 40px/1.2 "Inter";margin:14px 0}
+.num{flex:none;width:56px;height:56px;border-radius:8px;background:var(--naranja);color:var(--marino);display:grid;place-items:center;font:800 34px "Poppins"}
+.item.pendiente{opacity:.35}
+.dato{font:800 64px/1.1 "Poppins";text-align:center;color:#fff}
+.dato .a{color:var(--naranja)}
+.dato small{display:block;font:600 34px "Inter";color:var(--gris);margin-top:10px}
+.oscuro{position:absolute;inset:0;backdrop-filter:blur(16px) brightness(.42) saturate(.8)}
+.arroba{position:absolute;left:60px;right:60px;text-align:center;font:700 44px "Inter";color:#fff}
+.guia{display:none}body.con-guia .guia{display:block}
+.zona{position:absolute;background:rgba(255,0,80,.22)}
+</style></head><body>
+<div id="bg"></div><div class="silueta hombros"></div><div class="silueta cabeza"></div><div class="etiqueta-cara">AQUÍ VA LA CARA</div><div id="capa"></div>
+<div class="guia"><div class="zona" style="top:0;left:0;right:0;height:240px"></div><div class="zona" style="top:1340px;left:0;right:0;bottom:0"></div>
+<div class="zona" style="top:240px;left:0;width:60px;height:1100px"></div><div class="zona" style="top:240px;right:0;width:60px;height:1100px"></div></div>
+<script>
+const E={
+ gancho:['bg1.jpg',`<div class="gancho" style="top:940px"><span class="l1">¿Aprender finanzas</span><span class="l1">es <span class="a">perder el tiempo?</span></span><span class="raya"></span></div>
+   <div class="sub" style="top:1180px">Desliza si crees que<br>aprender de <span class="a">finanzas</span></div>`],
+ lista:['bg2.jpg',`<div class="sub" style="top:268px">¿Cómo prepararte para<br>los <span class="a">cambios económicos</span>?</div>
+   <div class="tarjeta" style="top:1010px;padding:28px 42px">
+   <div class="item"><div class="num">1</div>Cómo funciona el dinero</div>
+   <div class="item"><div class="num">2</div>Prepararte para los cambios</div>
+   <div class="item pendiente"><div class="num">3</div>Educación financiera</div></div>`],
+ dato:['bg2.jpg',`<div class="sub" style="top:268px">El próximo <span class="a">12 de diciembre</span></div>
+   <div class="tarjeta" style="top:1030px;padding:36px 42px 32px"><div class="dato">12 de diciembre · <span class="a">Pereira</span><small>Encuentro especial</small></div></div>`],
+ cierre:['bg1.jpg',`<div class="oscuro"></div><div class="gancho" style="top:960px"><span class="l1">Escribe la palabra</span><span class="l1"><span class="a">Pereira</span></span><span class="raya"></span></div>
+   <div class="arroba" style="top:1220px">@luis_ospina363</div>`]};
+const p=new URLSearchParams(location.search); const e=E[p.get('escena')||'gancho'];
+document.getElementById('capa').innerHTML=e[1];
+if(p.get('guia')==='1')document.body.classList.add('con-guia');
+</script></body></html>
