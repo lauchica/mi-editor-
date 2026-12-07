@@ -100,7 +100,9 @@ Cada vez que se apruebe una corrección, añádela aquí:
 `- AAAA-MM-DD: qué estaba mal → cómo se hace ahora`
 
 - 2026-12-04: en las muestras, las tarjetas tapaban la barbilla → las tarjetas empiezan debajo de la barbilla; si no caben antes de y 1340, se quita el título de la lista.
+- 2026-12-07: en un video animado, una tarjeta tapaba a medias otras notas y se veían trozos por detrás → si una tarjeta o caja tapa otros elementos, esos elementos se desvanecen (fundido + bajada corta, ~0,35 s) justo antes de que entre la tarjeta.
 
 ## Registro de cambios
 - 2026-12-04: skill creada a partir de la entrevista y de las muestras aprobadas (secciones A–J).
   Estilo independiente de Lau Chica: azul marino + naranja, Inter/Poppins, cajas sólidas, imagen fría con contraste.
+- 2026-12-07: nueva corrección aprobada: los elementos tapados por una tarjeta se desvanecen antes de que entre.
