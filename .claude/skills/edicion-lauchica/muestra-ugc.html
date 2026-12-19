@@ -1,0 +1,96 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:"Playfair";src:url("../../../marca/fuentes/PlayfairDisplay-600-italic.ttf");font-weight:600;font-style:italic}
+@font-face{font-family:"Montserrat";src:url("../../../marca/fuentes/Montserrat-600.ttf");font-weight:600}
+@font-face{font-family:"Montserrat";src:url("../../../marca/fuentes/Montserrat-800.ttf");font-weight:800}
+:root{--fucsia:#E8368F;--tinta:#2B2233;--mantequilla:#FFF4B8;--crema:#FFF8F3;--rosa:#FCE1EC}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:linear-gradient(160deg,#E8DFF5,#FCE1EC 50%,#FFE5D4)}
+body{position:relative;font-family:"Montserrat"}
+#bg{position:absolute;inset:0;width:1080px;height:1920px}
+.el{position:absolute;opacity:0}
+/* etiqueta */
+.etq{display:inline-block;background:var(--mantequilla);color:var(--fucsia);font:800 66px/1 "Montserrat";padding:22px 30px 20px;border-radius:6px;box-shadow:0 8px 24px rgba(43,34,51,.18);white-space:nowrap}
+.etq.s{font-size:50px;padding:18px 24px 16px}
+.estrella{position:absolute;width:70px;height:70px}
+/* buscador */
+.busca{display:flex;align-items:center;gap:18px;background:#fff;border:3px solid var(--fucsia);border-radius:60px;padding:16px 18px 16px 30px;box-shadow:0 10px 28px rgba(43,34,51,.2);font:600 44px/1 "Montserrat";color:var(--tinta);white-space:nowrap}
+.busca .pal{width:4px;height:52px;background:var(--fucsia);border-radius:2px;position:relative}
+.busca .pal:before,.busca .pal:after{content:"";position:absolute;left:-5px;width:14px;height:14px;border-radius:50%;background:var(--fucsia)}
+.busca .pal:before{top:-6px}.busca .pal:after{bottom:-6px}
+.busca .x{width:52px;height:52px;border-radius:50%;background:var(--fucsia);color:#fff;display:grid;place-items:center;font:800 30px "Montserrat";margin-left:10px}
+.cur{display:inline-block;width:4px;height:50px;background:var(--fucsia);vertical-align:-8px;margin-left:3px}
+/* tecleado */
+.tec{display:flex;flex-direction:column;align-items:center;gap:10px}
+.tec .l{background:var(--mantequilla);color:var(--fucsia);font:800 60px/1 "Montserrat";padding:18px 26px 16px;border-radius:6px;white-space:nowrap;min-height:94px;min-width:120px}
+.tec .l .c{opacity:0}
+/* lista */
+.lst{display:flex;flex-direction:row;justify-content:center;gap:16px}
+.lst .b{background:var(--mantequilla);color:var(--fucsia);font:800 48px/1 "Montserrat";padding:18px 24px 16px;border-radius:6px;box-shadow:0 8px 22px rgba(43,34,51,.16);white-space:nowrap}
+.lst .b:nth-child(2){background:var(--rosa)}
+/* título producto */
+.tit{font:italic 600 96px/1.05 "Playfair";color:var(--crema);text-align:center;white-space:nowrap;
+ text-shadow:0 0 18px rgba(232,54,143,.55),0 2px 6px rgba(43,34,51,.5),0 8px 30px rgba(43,34,51,.35)}
+.chispa{position:absolute;width:44px;height:44px}
+.rotulo{position:absolute;left:60px;top:250px;font:800 26px/1 "Montserrat";color:#fff;background:rgba(43,34,51,.55);padding:10px 16px;border-radius:30px;letter-spacing:1px;opacity:0}
+.guia{display:none}body.g .guia{display:block}.zona{position:absolute;background:rgba(255,0,80,.25)}
+</style></head><body>
+<!-- Muestra aprobada 2026-12-19 del módulo Producto/UGC (sección K). Ábrela en el navegador; se repite sola. &g=1 muestra las zonas seguras. -->
+<img id="bg" style="display:none">
+<div class="rotulo" id="rot"></div>
+<!-- 1 etiqueta -->
+<div class="el" id="e1" style="left:0;right:0;top:1160px;text-align:center"><span class="etq" id="e1b">Mi ritual de ahorro</span></div>
+<svg class="estrella el" id="st1" viewBox="0 0 100 100" style="left:505px;top:1290px"><path d="M50 4 C54 34 66 46 96 50 C66 54 54 66 50 96 C46 66 34 54 4 50 C34 46 46 34 50 4Z" fill="#E8368F"/></svg>
+<!-- 2 buscador -->
+<div class="el" id="e2" style="left:0;right:0;top:1180px;display:flex;justify-content:center"><div class="busca"><div class="pal"></div><span id="bq"></span><span class="cur" id="bc"></span><div class="x">✕</div></div></div>
+<!-- 3 tecleado -->
+<div class="el tec" id="e3" style="left:0;right:0;top:1130px"><div class="l" id="t1"></div><div class="l" id="t2"></div></div>
+<!-- 4 lista -->
+<div class="el lst" id="e4" style="left:60px;right:60px;top:1190px"><div class="b">Ahorrar</div><div class="b">Invertir</div><div class="b">Crecer</div></div>
+<!-- 5 título -->
+<div class="el" id="e5" style="left:60px;right:60px;top:1180px"><div class="tit">Mi plan 2027</div></div>
+<svg class="chispa el" id="c1" viewBox="0 0 100 100" style="left:150px;top:1160px"><path d="M50 4 C54 34 66 46 96 50 C66 54 54 66 50 96 C46 66 34 54 4 50 C34 46 46 34 50 4Z" fill="#E8368F"/></svg>
+<svg class="chispa el" id="c2" viewBox="0 0 100 100" style="left:880px;top:1270px"><path d="M50 4 C54 34 66 46 96 50 C66 54 54 66 50 96 C46 66 34 54 4 50 C34 46 46 34 50 4Z" fill="#FFF4B8"/></svg>
+<svg class="chispa el" id="c3" viewBox="0 0 100 100" style="left:860px;top:1150px;width:30px;height:30px"><path d="M50 4 C54 34 66 46 96 50 C66 54 54 66 50 96 C46 66 34 54 4 50 C34 46 46 34 50 4Z" fill="#E8368F"/></svg>
+<div class="guia"><div class="zona" style="top:0;left:0;right:0;height:240px"></div><div class="zona" style="top:1340px;left:0;right:0;bottom:0"></div>
+<div class="zona" style="top:240px;left:0;width:60px;height:1100px"></div><div class="zona" style="top:240px;right:0;width:60px;height:1100px"></div></div>
+<script src="../../../marca/gsap.min.js"></script><script>
+if(location.search.includes('g=1'))document.body.classList.add('g');
+function letras(el,txt){el.innerHTML=[...txt].map(c=>'<span class="c">'+(c===' '?'&nbsp;':c)+'</span>').join('');return el.querySelectorAll('.c');}
+const tl=gsap.timeline({paused:true});const R=document.getElementById('rot');
+const rot=[[0,'1 · Etiqueta'],[3,'2 · Buscador'],[6.2,'3 · Texto tecleado'],[9.6,'4 · Lista'],[12.6,'5 · Título de producto']];
+rot.forEach(([t,s])=>{tl.call(()=>{R.textContent=s;},null,t+0.01);tl.call(()=>{R.textContent=rot.filter(r=>r[0]<=t-0.01).pop()?.[1]||'';},null,t-0.001);});
+tl.set('#rot',{opacity:1},0);
+// 1 etiqueta: barre de izquierda a derecha + estrella
+tl.set('#e1',{opacity:1},0.3);
+tl.fromTo('#e1b',{clipPath:'inset(0 100% 0 0)',scale:.9},{clipPath:'inset(0 0% 0 0)',scale:1,duration:0.35,ease:'power3.out'},0.3);
+tl.fromTo('#st1',{opacity:0,scale:0,rotation:-90},{opacity:1,scale:1,rotation:0,duration:0.45,ease:'back.out(2.4)'},0.6);
+tl.to('#st1',{rotation:20,y:-6,duration:1,yoyo:true,repeat:1,ease:'sine.inOut'},1.05);
+tl.to(['#e1','#st1'],{opacity:0,y:10,duration:0.25},2.7);
+// 2 buscador
+tl.fromTo('#e2',{opacity:0,y:30,scale:.92},{opacity:1,y:0,scale:1,duration:0.4,ease:'back.out(1.8)'},3.0);
+const bq=document.getElementById('bq');const txt='Educación financiera';
+const o={n:0};tl.to(o,{n:txt.length,duration:1.4,ease:'none',onUpdate:()=>{bq.textContent=txt.slice(0,Math.round(o.n));}},3.45);
+tl.fromTo('#bc',{opacity:1},{opacity:0,duration:0.3,repeat:7,yoyo:true,ease:'steps(1)'},3.45);
+tl.fromTo('#e2 .x',{scale:1},{scale:1.25,duration:0.15,yoyo:true,repeat:1},5.1);
+tl.to('#e2',{opacity:0,y:10,duration:0.25},5.9);
+// 3 tecleado
+const c1=letras(document.getElementById('t1'),'Empieza con poco');const c2=letras(document.getElementById('t2'),'y sé constante_');
+tl.set('#e3',{opacity:1},6.2);
+gsap.set('#t2',{opacity:0});
+c1.forEach((c,i)=>tl.set(c,{opacity:1},6.35+i*0.06));
+tl.set('#t2',{opacity:1},6.35+c1.length*0.06+0.15);
+c2.forEach((c,i)=>tl.set(c,{opacity:1},6.5+c1.length*0.06+0.15+i*0.06));
+tl.to('#e3',{opacity:0,y:10,duration:0.25},9.3);
+// 4 lista: cada cajita entra girando un poco
+tl.set('#e4',{opacity:1},9.6);
+gsap.utils.toArray('#e4 .b').forEach((b,i)=>tl.fromTo(b,{opacity:0,y:40,rotation:i%2?5:-5},{opacity:1,y:0,rotation:i%2?2:-2,duration:0.35,ease:'back.out(1.8)'},9.7+i*0.5));
+tl.to('#e4',{opacity:0,y:10,duration:0.25},12.3);
+// 5 título con chispas
+tl.fromTo('#e5',{opacity:0,y:16,letterSpacing:'8px'},{opacity:1,y:0,letterSpacing:'0px',duration:0.6,ease:'power2.out'},12.7);
+['#c1','#c2','#c3'].forEach((c,i)=>{tl.fromTo(c,{opacity:0,scale:0},{opacity:1,scale:1,duration:0.35,ease:'back.out(2.5)'},12.9+i*0.15);
+ tl.to(c,{scale:.6,opacity:.6,duration:0.5,yoyo:true,repeat:3,ease:'sine.inOut'},13.3+i*0.15);});
+tl.set({},{},15.6);
+window.DUR=15.6;
+window.pintar=async(t,src)=>{const bg=document.getElementById('bg');if(src){bg.style.display='block';bg.src=src;await bg.decode();}tl.seek(t,false);};
+if(!navigator.webdriver){tl.repeat(-1);tl.play();}
+</script></body></html>

@@ -118,6 +118,28 @@ no inventar datos, sin música con derechos.
   `2026-12-03_trucos-ia_post.txt`.
 - Antes de exportar: vista previa completa (aprobación 2).
 
+## K. Producto / UGC (solo videos de producto, belleza o UGC)
+Módulo aparte: en los reels normales se siguen usando las tarjetas de cristal y los subtítulos discretos.
+Muestra aprobada en `muestra-ugc.html`. Inspirado en la forma de diseñar de una referencia UGC
+(nunca copiar sus textos, marca, música ni caras).
+- Color extra: **amarillo mantequilla** `#FFF4B8` para los recuadros (alternar con rosa suave `#FCE1EC`).
+  Texto en fucsia `#E8368F`; tinta `#2B2233` solo dentro del buscador.
+- Letra: **Montserrat 800** (texto de recuadros) y **Playfair cursiva 600** (título de producto).
+- 5 tipos de texto:
+  1. **Etiqueta**: Montserrat 800, 66 px, fucsia sobre recuadro mantequilla (esquinas 6 px, relleno 22/30 px,
+     sombra suave). Entra barriendo de izquierda a derecha (~0,35 s) y una estrella fucsia gira debajo.
+  2. **Buscador**: barra blanca con borde fucsia de 3 px, esquinas redondas, cursor fucsia y círculo ✕ fucsia.
+     Montserrat 600, 44 px, tinta. El texto se escribe letra a letra con cursor que parpadea.
+  3. **Texto tecleado**: 1–2 líneas en recuadros mantequilla (Montserrat 800, 60 px, fucsia) que aparecen
+     letra a letra (~0,06 s por letra); la última termina en «_».
+  4. **Lista**: cajitas mantequilla/rosa (Montserrat 800, 48 px) en fila, entran una a una (~0,5 s entre ellas)
+     subiendo con un giro de ±2°, como stickers. Si no caben en una fila, se acortan las palabras.
+  5. **Título de producto**: Playfair cursiva 600, 96 px, crema `#FFF8F3`, brillo rosa
+     (`0 0 18px rgba(232,54,143,.55)` + sombra suave) y 2–3 chispas fucsia/mantequilla que titilan.
+- Colocación: igual que las tarjetas (debajo de la cara, antes de y 1340, entre x 60 y 1020) o arriba (≈ y 262)
+  si no hay sitio. Un solo texto a la vez; sale con fundido corto antes del siguiente.
+- Datos del producto: solo lo que se dice o se muestra en el video.
+
 ## Correcciones aprobadas
 Cada vez que Laura apruebe una corrección, añádela aquí:
 `- AAAA-MM-DD: qué estaba mal → cómo se hace ahora`
@@ -143,3 +165,5 @@ Cada vez que Laura apruebe una corrección, añádela aquí:
 - 2026-12-03: correcciones del reel 1202: colores para fondos rojos/fuertes (D, H), revisión de inicio y final
   de toma y de palabras clave (G), y voz emparejada por toma (I).
 - 2026-12-03: imagen con un poco más de color (B), aprobada en el reel 1202.
+- 2026-12-19: nuevo módulo Producto/UGC (K): amarillo mantequilla, etiqueta, buscador, texto tecleado,
+  lista de stickers y título de producto, con muestra `muestra-ugc.html`. Los reels normales no cambian.
