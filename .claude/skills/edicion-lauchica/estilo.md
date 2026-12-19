@@ -11,6 +11,7 @@
   Revisar inicio y final de cada toma (nada de celular ni risas) y escuchar que cada palabra clave suena.
 - **Tarjetas:** cristal pastel para listas numeradas y frases clave. Pantallas dentro de un móvil con el fondo desenfocado. 1–2 stickers pequeños.
 - **Producto / UGC:** solo en videos de producto o belleza: recuadros amarillo mantequilla `#FFF4B8` con letra Montserrat 800 fucsia (etiqueta, texto tecleado, lista de stickers), barra de buscador y título de producto en Playfair cursiva crema con chispas. Ver `muestra-ugc.html`.
+- **Carruseles:** portada con una pregunta que rete (MAYÚSCULAS + final en cursiva) y el tema en una cajita pequeña; la descripción empieza con esa pregunta.
 - **Cierre:** plano oscurecido con la frase final y @laura_chica20.
 - **Sonido:** efectos sutiles generados (pop, whoosh, clic, ding), voz limpia y emparejada entre tomas, sin música.
 - **Entrega:** 1080×1920 a 30 fps, portada y texto del post, nombres con fecha y tema.

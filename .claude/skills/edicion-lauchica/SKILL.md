@@ -140,6 +140,16 @@ Muestra aprobada en `muestra-ugc.html`. Inspirado en la forma de diseñar de una
   si no hay sitio. Un solo texto a la vez; sale con fundido corto antes del siguiente.
 - Datos del producto: solo lo que se dice o se muestra en el video.
 
+## L. Carruseles (4:5, 1080×1350)
+- **Portada con pregunta que rete**: lámina 1 con foto completa y sombreado del color del carrusel.
+  - Línea 1: la pregunta en MAYÚSCULAS (letra de cuerpo del carrusel, peso fuerte, blanco).
+  - Línea 2: el final de la pregunta en cursiva grande, en el color de acento del carrusel.
+  - Debajo, el tema del carrusel en una **cajita pequeña** (píldora translúcida, MAYÚSCULAS ~21 px,
+    borde blanco fino), siempre en una sola línea.
+  - La pregunta es directa y personal («¿Y si no eres tú la que manda en tu dinero?»), sin inventar datos.
+- La descripción del post empieza con la misma pregunta.
+- Texto sobre el pecho o la parte baja, nunca sobre la cara; cada línea cabe en una fila.
+
 ## Correcciones aprobadas
 Cada vez que Laura apruebe una corrección, añádela aquí:
 `- AAAA-MM-DD: qué estaba mal → cómo se hace ahora`
@@ -167,3 +177,5 @@ Cada vez que Laura apruebe una corrección, añádela aquí:
 - 2026-12-03: imagen con un poco más de color (B), aprobada en el reel 1202.
 - 2026-12-19: nuevo módulo Producto/UGC (K): amarillo mantequilla, etiqueta, buscador, texto tecleado,
   lista de stickers y título de producto, con muestra `muestra-ugc.html`. Los reels normales no cambian.
+- 2026-12-19: nueva sección Carruseles (L): portada con pregunta que rete y el tema en una cajita pequeña,
+  aprobada en los 6 carruseles del 19 de diciembre.
