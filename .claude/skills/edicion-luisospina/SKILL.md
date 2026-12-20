@@ -87,7 +87,15 @@ no inventar datos, sin música con derechos.
   Solo en títulos, tarjetas y zooms, no en cada corte.
 - Volumen: más presentes que en Lau Chica pero siempre por debajo de la voz (−14 a −18 dB respecto a la voz).
 - Voz: limpiar ruido, **emparejar cada toma** (volumen ±1 dB y tono) y nivelar a ≈ −14 LUFS.
-- **Sin música**: se pone en la app al publicar.
+- **Ruido de fondo de la voz** (audios de WhatsApp o grabados en casa): quitarlo con un perfil tomado
+  de los silencios del propio audio: `python3 -I limpiar_ruido.py entrada salida.wav "0-0.28,10.85-12.1" 20`
+  (tramos en segundos donde no se habla; 20 = dB de reducción). Va antes de la ecualización y la compresión.
+  Comprobar con Whisper que todas las palabras se siguen entendiendo.
+- **Sin música con derechos**: la música de verdad se pone en la app al publicar.
+- **Base de fondo generada** (cuando el video queda muy en silencio, p. ej. videos animados solo con voz):
+  `python3 -I fondo_alegre.py fondo.wav DURACION` → base alegre tipo explicativa (tono mayor, marimba, palmas).
+  Nunca triste ni en tono menor. Mezcla a ≈ −27 LUFS y que baje cuando hay voz
+  (`sidechaincompress=threshold=0.05:ratio=2.5:attack=20:release=300`). Entrada y salida suaves.
 
 ## J. Entrega
 - Video MP4 H.264, **1080×1920, 30 fps**, audio AAC.
@@ -106,3 +114,5 @@ Cada vez que se apruebe una corrección, añádela aquí:
 - 2026-12-04: skill creada a partir de la entrevista y de las muestras aprobadas (secciones A–J).
   Estilo independiente de Lau Chica: azul marino + naranja, Inter/Poppins, cajas sólidas, imagen fría con contraste.
 - 2026-12-07: nueva corrección aprobada: los elementos tapados por una tarjeta se desvanecen antes de que entre.
+- 2026-12-20: voz sin ruido de fondo con perfil de los silencios (`limpiar_ruido.py`) y base musical alegre generada
+  con código para videos que quedan en silencio (`fondo_alegre.py`), aprobadas en «La rueda del dinero».

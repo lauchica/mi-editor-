@@ -8,5 +8,5 @@
 - **Tarjetas:** sólidas azul marino con borde superior naranja; números en cuadros naranjas.
 - **Ritmo:** natural, zooms suaves; revisar inicio y final de cada toma.
 - **Cierre:** plano oscurecido con la frase final en caja y @luis_ospina363.
-- **Sonido:** efectos secos y marcados (golpe, clic, whoosh) bajo la voz; voz emparejada; sin música.
+- **Sonido:** efectos secos y marcados (golpe, clic, whoosh) bajo la voz; voz emparejada y sin ruido de fondo; sin música con derechos (si queda en silencio, base alegre generada, bajita bajo la voz).
 - **Entrega:** 1080×1920 a 30 fps, portada y texto del post, nombres con fecha y tema.
